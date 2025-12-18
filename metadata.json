@@ -1,0 +1,7 @@
+{
+  "name": "CulinaryVision Smart Fridge Assistant",
+  "description": "A sleek AI-powered cooking assistant that scans your fridge to identify ingredients and suggests personalized recipes with step-by-step hands-free guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
